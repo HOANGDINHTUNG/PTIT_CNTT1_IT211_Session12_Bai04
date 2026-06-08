@@ -1,0 +1,155 @@
+﻿Initialized native services in: C:\Users\Admin\.gradle\native
+Initialized jansi services in: C:\Users\Admin\.gradle\native
+Found daemon DaemonInfo{pid=7148, address=[6b142507-e910-446b-bcde-3ba75217ae19 port:56013, addresses:[/127.0.0.1]], state=Idle, lastBusy=1780933309428, context=DefaultDaemonContext[uid=d83b7576-48a8-4f64-97de-e55ba4d66ca6,javaHome=C:\Users\Admin\.antigravity\extensions\redhat.java-1.54.0-win32-x64\jre\21.0.10-win32-x86_64,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=7148,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+JVM is incompatible.
+Wanted: DaemonRequestContext{jvmCriteria=D:\Java (no Daemon JVM specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=384m, -XX:+HeapDumpOnOutOfMemoryError, -Xms256m, -Xmx512m, -Dfile.encoding=UTF-8, -Duser.country=US, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+Actual: DefaultDaemonContext[uid=d83b7576-48a8-4f64-97de-e55ba4d66ca6,javaHome=C:\Users\Admin\.antigravity\extensions\redhat.java-1.54.0-win32-x64\jre\21.0.10-win32-x86_64,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=7148,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+  Looking for a different daemon...
+Found daemon DaemonInfo{pid=736, address=[49eded6e-aa68-4c9b-bd91-99ba6e97d66d port:56194, addresses:[/127.0.0.1]], state=Idle, lastBusy=1780933367428, context=DefaultDaemonContext[uid=e7b443d5-3adb-4f9f-92a9-163b13490c0b,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=736,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+JVM is incompatible.
+Wanted: DaemonRequestContext{jvmCriteria=D:\Java (no Daemon JVM specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=384m, -XX:+HeapDumpOnOutOfMemoryError, -Xms256m, -Xmx512m, -Dfile.encoding=UTF-8, -Duser.country=US, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+Actual: DefaultDaemonContext[uid=e7b443d5-3adb-4f9f-92a9-163b13490c0b,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=736,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+  Looking for a different daemon...
+The client will now receive all logging from the daemon (pid: 10856). The daemon log file: C:\Users\Admin\.gradle\daemon\9.5.1\daemon-10856.out.log
+Starting 7th build in daemon [uptime: 18 mins 43.734 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 512 MiB, non-heap usage: 16% of 384 MiB]
+Using 8 worker leases.
+Operational build model parameters: {cachingModelBuilding=false, configurationCache=false, configurationCacheDisabledReason=null, configurationCacheParallelLoad=false, configurationCacheParallelStore=false, configureOnDemand=false, invalidateCoupledProjects=false, isolatedProjects=false, modelAsProjectDependency=false, modelBuilding=false, parallelModelBuilding=false, parallelProjectConfiguration=false, parallelProjectExecution=false, resilientModelBuilding=false}
+Now considering [D:\Documents\JAVA WEB SERVICE\PTIT_CNTT1_IT211_Session12_Bai04, D:\Documents\JAVA WEB SERVICE\PTIT_CNTT1_IT211_Session12_Bai03] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'D:\Documents\JAVA WEB SERVICE\PTIT_CNTT1_IT211_Session12_Bai04\settings.gradle'.
+Projects loaded. Root project using build file 'D:\Documents\JAVA WEB SERVICE\PTIT_CNTT1_IT211_Session12_Bai04\build.gradle'.
+Included projects: [root project 'Bai04']
+
+> Configure project :
+Evaluating root project 'Bai04' using build file 'D:\Documents\JAVA WEB SERVICE\PTIT_CNTT1_IT211_Session12_Bai04\build.gradle'.
+Resolved plugin [id: 'java']
+Resolved plugin [id: 'org.springframework.boot', version: '3.2.5']
+Resolved plugin [id: 'io.spring.dependency-management', version: '1.1.7']
+Applying dependency management to configuration 'annotationProcessor' in project 'Bai04'
+Applying dependency management to configuration 'apiElements' in project 'Bai04'
+Applying dependency management to configuration 'archives' in project 'Bai04'
+Applying dependency management to configuration 'bootArchives' in project 'Bai04'
+Applying dependency management to configuration 'compileClasspath' in project 'Bai04'
+Applying dependency management to configuration 'compileOnly' in project 'Bai04'
+Applying dependency management to configuration 'default' in project 'Bai04'
+Applying dependency management to configuration 'developmentOnly' in project 'Bai04'
+Applying dependency management to configuration 'implementation' in project 'Bai04'
+Applying dependency management to configuration 'mainSourceElements' in project 'Bai04'
+Applying dependency management to configuration 'productionRuntimeClasspath' in project 'Bai04'
+Applying dependency management to configuration 'runtimeClasspath' in project 'Bai04'
+Applying dependency management to configuration 'runtimeElements' in project 'Bai04'
+Applying dependency management to configuration 'runtimeOnly' in project 'Bai04'
+Applying dependency management to configuration 'testAndDevelopmentOnly' in project 'Bai04'
+Applying dependency management to configuration 'testAnnotationProcessor' in project 'Bai04'
+Applying dependency management to configuration 'testCompileClasspath' in project 'Bai04'
+Applying dependency management to configuration 'testCompileOnly' in project 'Bai04'
+Applying dependency management to configuration 'testImplementation' in project 'Bai04'
+Applying dependency management to configuration 'testResultsElementsForTest' in project 'Bai04'
+Applying dependency management to configuration 'testRuntimeClasspath' in project 'Bai04'
+Applying dependency management to configuration 'testRuntimeOnly' in project 'Bai04'
+All projects evaluated.
+Task name matched 'bootJar'
+Selected primary task 'bootJar' from project :
+Resolving global dependency management for project 'Bai04'
+Excluding []
+Excluding []
+Excluding []
+Excluding []
+Excluding []
+Tasks to be executed: [task ':compileJava', task ':processResources', task ':classes', task ':resolveMainClassName', task ':bootJar']
+Tasks that were excluded: []
+Resolve mutations for :compileJava (Thread[#364,Execution worker,5,main]) started.
+:compileJava (Thread[#364,Execution worker,5,main]) started.
+
+> Task :compileJava UP-TO-DATE
+Custom actions are attached to task ':compileJava'.
+Caching disabled for task ':compileJava' because:
+  Build cache is disabled
+Skipping task ':compileJava' as it is up-to-date.
+Resolve mutations for :processResources (Thread[#364,Execution worker,5,main]) started.
+:processResources (Thread[#364,Execution worker,5,main]) started.
+
+> Task :processResources UP-TO-DATE
+Caching disabled for task ':processResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':processResources' as it is up-to-date.
+Resolve mutations for :classes (Thread[#364,Execution worker,5,main]) started.
+:classes (Thread[#364,Execution worker,5,main]) started.
+
+> Task :classes UP-TO-DATE
+Skipping task ':classes' as it has no actions.
+Resolve mutations for :resolveMainClassName (Thread[#364,Execution worker,5,main]) started.
+:resolveMainClassName (Thread[#364,Execution worker,5,main]) started.
+
+> Task :resolveMainClassName UP-TO-DATE
+Caching disabled for task ':resolveMainClassName' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':resolveMainClassName' as it is up-to-date.
+Resolve mutations for :bootJar (Thread[#365,Execution worker Thread 2,5,main]) started.
+:bootJar (Thread[#365,Execution worker Thread 2,5,main]) started.
+
+> Task :bootJar FAILED
+Excluding []
+Caching disabled for task ':bootJar' because:
+  Build cache is disabled
+  Not worth caching
+Task ':bootJar' is not up-to-date because:
+  Task has failed previously.
+./gradlew : 
+At line:1 char:1
++ ./gradlew bootJar 
+--info > build.log 
+2>&1
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (:String   
+ ) [], RemoteExce    
+ption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+FAILURE: Build 
+failed with an 
+exception.
+
+* What went wrong:
+Execution failed for 
+task ':bootJar' 
+(registered by 
+plugin 'org.springfra
+mework.boot').
+> 'java.lang.Integer 
+org.gradle.api.file.C
+opyProcessingSpec.get
+DirMode()'
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --debug 
+option to get more 
+log output.
+> Run with --scan to 
+get full insights 
+from a Build Scan 
+(powered by 
+Develocity).
+> Get more help at ht
+tps://help.gradle.org
+.
+
+BUILD FAILED in 1s
+4 actionable tasks: 1 executed, 3 up-to-date
+Watched directory hierarchies: [D:\Documents\JAVA WEB SERVICE\PTIT_CNTT1_IT211_Session12_Bai04, D:\Documents\JAVA WEB SERVICE\PTIT_CNTT1_IT211_Session12_Bai03]
